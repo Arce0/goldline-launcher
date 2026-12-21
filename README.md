@@ -16,6 +16,26 @@ Pour Windows 10 et 11. L'installateur n'est pas signé : Windows peut afficher u
 
 ## En images
 
+### Quatre thèmes animés
+
+Change l'ambiance du launcher en un clic : le décor réagit à ta souris et à tes clics.
+
+**Noël** : le galion illuminé sous l'aurore boréale
+
+![Thème Noël](images/theme-noel.png)
+
+**Océan** : la boussole et la route d'or
+
+![Thème Océan](images/theme-ocean.png)
+
+**Haki des Rois** : les éclairs frappent toute la fenêtre
+
+![Thème Haki des Rois](images/theme-haki.png)
+
+**Orbes** : chaque orbe déchaîne son pouvoir
+
+![Thème Orbes](images/theme-orbes.png)
+
 ### Choisis entre beauté et fluidité
 
 Cinq profils graphiques, de Maximum FPS à Qualité, ou tes propres réglages.
